@@ -1,0 +1,126 @@
+html,
+h1,
+h2,
+h3,
+h4,
+p {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  scroll-behavior: smooth;
+  color: black;
+}
+header {
+  position: sticky;
+  top: -15px;
+  padding-top: 15px;
+  opacity: 1;
+  background-color: white;
+}
+body {
+  background-color: #ffdede;
+}
+
+a:link {
+  color: #364968;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: #267fac;
+  text-decoration: underline;
+}
+
+a:active {
+  color: coral;
+}
+nav a {
+  color:aliceblue;
+}
+nav a:hover {
+  transform: scale(105%);
+}
+.hr {
+  height: 5px;
+  width: 100%;
+  background-color: #000000;
+}
+
+table,
+tr,
+th,
+td {
+  border: 1px solid;
+  border-collapse: collapse;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  width: 60%;
+}
+
+ul {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+ol {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+p {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 56rem;
+  margin: 3rem auto;
+}
+
+.title {
+  border-bottom: 5px solid #000000;
+  width: auto;
+  height: auto;
+  margin-bottom: 4rem;
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+.box {
+  width: auto;
+  border: #000000 2px solid;
+}
+
+.link {
+  background-color: #cfe2ff;
+  padding: 1rem 1rem;
+  margin: 1rem 2rem 2rem 0rem;
+  border-radius: 50%;
+  box-shadow: 0rem 0.5rem 0.5rem -.2rem rgba(0, 0, 0, .2);
+  transition: 1s;
+}
+
+.link:hover {
+  display: inline-block;
+  transform: scale(105%);
+  background-color: rgb(248, 247, 247);
+}
+.emailicon {
+  color: black;
+  transform: scale(200%);
+}
+/** i got help **/

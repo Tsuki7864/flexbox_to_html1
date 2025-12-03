@@ -1,0 +1,62 @@
+.rectangle {
+  height: 3rem;
+  width: 6rem;
+  margin: 2rem auto;
+  border: 2px solid black;
+  transform: rotate(1);
+  text-align: center;
+}
+
+.rect1 {
+  background-color: yellow;
+  transition: 1s;
+}
+
+.rect1:hover {
+  transform: rotate(-45deg);
+  transition: 1s;
+}
+
+.rect2 {
+  background-color: #dddddd;
+  transition: 1s ease-in-out;
+}
+
+.rect2:hover {
+  background-color: #000000;
+  transition: 1s ease-in-out;
+}
+
+.rect3 {
+  background-color: red;
+  transition: 4s;
+}
+
+.rect3:hover {
+  transform: translate(50px, 0);
+  transition: 1s ease-in-out;
+}
+
+.rect4 {
+  background-color: purple;
+  transition: 1s linear;
+}
+
+.rect4:hover {
+  transform: translate(50px, 0);
+  width: 3rem;
+  border-radius: 10px;
+  transition: 1s ease-in-out;
+}
+
+.rect5 {
+  background-color: blue;
+}
+
+.rect5:hover {
+  transform: rotate(-45deg);
+  transition: 1s ease-in-out;
+  width: 3rem;
+  border-radius: 10px;
+
+}
